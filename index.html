@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mine Only - Your Secure Vault</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0a; color: #e0e0e0; }
+  .hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem; background: linear-gradient(135deg, #1a0533 0%, #0d1b2a 50%, #1a0533 100%); }
+  .icon { width: 120px; height: 120px; background: linear-gradient(135deg, #7c3aed, #a855f7); border-radius: 28px; display: flex; align-items: center; justify-content: center; margin-bottom: 2rem; box-shadow: 0 20px 60px rgba(124, 58, 237, 0.3); }
+  .icon svg { width: 64px; height: 64px; fill: white; }
+  h1 { font-size: 3rem; font-weight: 700; margin-bottom: 0.5rem; background: linear-gradient(135deg, #c084fc, #a855f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .subtitle { font-size: 1.25rem; color: #a0a0a0; margin-bottom: 3rem; }
+  .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; max-width: 900px; margin-bottom: 3rem; }
+  .feature { background: rgba(124, 58, 237, 0.08); border: 1px solid rgba(124, 58, 237, 0.2); border-radius: 16px; padding: 1.5rem; text-align: left; }
+  .feature h3 { color: #c084fc; margin-bottom: 0.5rem; font-size: 1rem; }
+  .feature p { color: #a0a0a0; font-size: 0.9rem; line-height: 1.5; }
+  .badges { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-bottom: 2rem; }
+  .badge { background: rgba(124, 58, 237, 0.15); border: 1px solid rgba(124, 58, 237, 0.3); border-radius: 20px; padding: 0.4rem 1rem; font-size: 0.8rem; color: #c084fc; }
+  .links { margin-top: 2rem; }
+  .links a { color: #a855f7; text-decoration: none; margin: 0 1rem; font-size: 0.9rem; }
+  .links a:hover { text-decoration: underline; }
+  footer { text-align: center; padding: 2rem; color: #606060; font-size: 0.8rem; border-top: 1px solid rgba(255,255,255,0.05); }
+</style>
+</head>
+<body>
+<div class="hero">
+  <div class="icon">
+    <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+  </div>
+  <h1>Mine Only</h1>
+  <p class="subtitle">Your Secure Vault</p>
+  <div class="badges">
+    <span class="badge">AES-256 Encryption</span>
+    <span class="badge">Local Storage Only</span>
+    <span class="badge">Zero Cloud Access</span>
+    <span class="badge">Biometric Lock</span>
+  </div>
+  <div class="features">
+    <div class="feature">
+      <h3>&#128274; Military-Grade Encryption</h3>
+      <p>Every file encrypted with AES-256-GCM. Keys stored in your device's secure enclave. No one -- not even us -- can access your data.</p>
+    </div>
+    <div class="feature">
+      <h3>&#128247; All Your Files</h3>
+      <p>Photos, videos, PDFs, documents, and notes. Organized in customizable shelves with colors and icons.</p>
+    </div>
+    <div class="feature">
+      <h3>&#128737; Three Layers of Protection</h3>
+      <p>Protect your vault, individual shelves, or specific items with Face ID, Touch ID, passcode, or pattern lock.</p>
+    </div>
+    <div class="feature">
+      <h3>&#128683; No Cloud, No Tracking</h3>
+      <p>Everything stays on your device. No server uploads, no analytics, no ads. Your files never leave your hands.</p>
+    </div>
+    <div class="feature">
+      <h3>&#128065; Hidden Shelves</h3>
+      <p>Make shelves invisible. Reveal them with authentication, then they auto-hide after your chosen timeout.</p>
+    </div>
+    <div class="feature">
+      <h3>&#128230; Encrypted Backup</h3>
+      <p>Archive your entire vault to a single encrypted file. Restore anytime. Encryption keys stay in your device keychain.</p>
+    </div>
+  </div>
+  <div class="links">
+    <a href="privacy/">Privacy Policy</a>
+    <a href="mailto:cheenu@cheenu.net">Support</a>
+  </div>
+</div>
+<footer>&copy; 2026 Cheenu. All rights reserved.</footer>
+</body>
+</html>

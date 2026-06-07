@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Box — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #2d2d2d;
+            background: #fafafa;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 3rem 2.5rem;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-size: 1.8rem;
+            color: #7C4DFF;
+            margin-bottom: 0.25rem;
+        }
+        .updated {
+            color: #888;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+        .overview {
+            background: #F3E5F5;
+            border-left: 4px solid #7C4DFF;
+            padding: 1rem 1.25rem;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 2rem;
+            font-size: 0.95rem;
+        }
+        h2 {
+            font-size: 1.25rem;
+            color: #333;
+            margin-top: 2rem;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.25rem;
+            border-bottom: 2px solid #EDE7F6;
+        }
+        h3 {
+            font-size: 1.05rem;
+            color: #555;
+            margin-top: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+        p { margin-bottom: 0.75rem; }
+        ul {
+            margin: 0.5rem 0 1rem 1.5rem;
+        }
+        li { margin-bottom: 0.35rem; }
+        strong { color: #333; }
+        .highlight {
+            background: #FFF3E0;
+            border: 1px solid #FFE0B2;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+        }
+        .warning {
+            background: #FFEBEE;
+            border: 1px solid #FFCDD2;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            font-size: 0.9rem;
+        }
+        th, td {
+            text-align: left;
+            padding: 0.6rem 0.75rem;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            background: #F5F5F5;
+            font-weight: 600;
+            color: #555;
+        }
+        a { color: #7C4DFF; }
+        .contact {
+            background: #EDE7F6;
+            padding: 1rem 1.25rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+        }
+        .contact a { font-weight: 600; }
+        @media (max-width: 600px) {
+            .container { padding: 1.5rem 1.25rem; }
+            h1 { font-size: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Privacy Policy for My Box</h1>
+    <p class="updated">Last Updated: June 5, 2026</p>
+
+    <div class="overview">
+        My Box is a secure personal file vault. Your files are stored exclusively on your device and are never uploaded to our servers. We do not have access to your content.
+    </div>
+
+    <h2>Information We Collect</h2>
+
+    <h3>Account Information</h3>
+    <p>When you create an account, we collect your email address and display name through one of the following authentication providers:</p>
+    <ul>
+        <li><strong>Email and Password</strong> — Your email and encrypted password are stored by Firebase Authentication (Google).</li>
+        <li><strong>Google Sign-In</strong> — Your Google account email and display name.</li>
+        <li><strong>Apple Sign-In</strong> — Your Apple ID email (or private relay email) and display name.</li>
+    </ul>
+    <p>We use this information solely for authentication — to verify your identity when you sign in.</p>
+
+    <h3>Content You Store</h3>
+    <p>All files, photos, videos, documents, and notes you add to My Box are stored locally on your device. This includes original files, encrypted copies, thumbnails, notes, and database records.</p>
+
+    <div class="highlight">
+        <strong>We never upload, transmit, copy, or access your stored content.</strong> Your content exists only on your physical device.
+    </div>
+
+    <h3>Information We Do Not Collect</h3>
+    <ul>
+        <li>Usage analytics</li>
+        <li>Location data</li>
+        <li>Device identifiers for tracking</li>
+        <li>Contacts or calendar data</li>
+        <li>We do not serve advertisements</li>
+        <li>We do not build user profiles</li>
+        <li>We do not sell any data to third parties</li>
+    </ul>
+
+    <h2>Encryption</h2>
+    <p>My Box uses <strong>AES-256-GCM encryption</strong>, a military-grade standard, to protect your files:</p>
+    <ul>
+        <li>Each encrypted item has its own unique encryption key</li>
+        <li>Keys are derived using PBKDF2 with 100,000 iterations and SHA-256</li>
+        <li>Keys are stored in your device's secure enclave (iOS Keychain / Android Keystore)</li>
+        <li>Thumbnails for encrypted images are also encrypted</li>
+        <li>We do not have access to your encryption keys</li>
+    </ul>
+
+    <h3>Reset by Owner</h3>
+    <p>If you enable "Reset by Owner" on a protected item, a master key on your device can recover access if you forget your passcode or pattern.</p>
+
+    <div class="warning">
+        If "Reset by Owner" is disabled, there is <strong>no way for anyone — including us</strong> — to recover your content if you forget your credentials. We cannot reset your keys or decrypt your files.
+    </div>
+
+    <h2>Data Storage and Security</h2>
+
+    <h3>Local Storage Only</h3>
+    <p>All content is stored exclusively on your device using:</p>
+    <ul>
+        <li><strong>SQLite database</strong> for metadata</li>
+        <li><strong>Device file system</strong> for files</li>
+        <li><strong>Secure storage</strong> (iOS Keychain / Android Keystore) for encryption keys</li>
+    </ul>
+    <p>No content is stored on remote servers, cloud services, or external databases.</p>
+
+    <h3>Backup and Restore</h3>
+    <p>You can create a backup archive stored locally on your device. If you transfer this file via AirDrop, email, or cloud storage, that transfer is under your control. Encrypted items remain encrypted in backups. Encryption keys are not included in backup archives.</p>
+
+    <h3>Screenshot Protection</h3>
+    <p>When viewing encrypted content, the App prevents screenshots and screen recordings. Unencrypted content does not have this restriction.</p>
+
+    <h2>Third-Party Services</h2>
+    <p>We use <strong>Google Firebase Authentication</strong> solely for sign-in. No other Firebase services are used for data storage or analytics.</p>
+    <ul>
+        <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+        <li><a href="https://www.apple.com/privacy">Apple Privacy Policy</a></li>
+        <li><a href="https://firebase.google.com/terms">Firebase Terms</a></li>
+    </ul>
+
+    <h2>Your Rights and Choices</h2>
+    <ul>
+        <li><strong>View</strong> all files, shelves, and metadata in the App</li>
+        <li><strong>Delete</strong> any item, shelf, or all content permanently</li>
+        <li><strong>Export</strong> your content via sharing or backup</li>
+        <li><strong>Encrypt or decrypt</strong> any item at your discretion</li>
+        <li><strong>Delete your account</strong> by signing out and uninstalling</li>
+    </ul>
+    <p>Deleted items are moved to Trash and permanently removed after 30 days. Uninstalling the App removes all data from your device.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>My Box is not directed at children under 13. We do not knowingly collect information from children under 13.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy and will notify you by updating the "Last Updated" date. Continued use after changes constitutes acceptance.</p>
+
+    <h2>Summary</h2>
+    <table>
+        <tr><th>What</th><th>Our Practice</th></tr>
+        <tr><td>Your files and photos</td><td>Stored only on your device, never uploaded</td></tr>
+        <tr><td>Encryption keys</td><td>Stored in device secure enclave, we cannot access them</td></tr>
+        <tr><td>Account email</td><td>Used only for sign-in</td></tr>
+        <tr><td>Analytics / Tracking</td><td>None</td></tr>
+        <tr><td>Advertising</td><td>None</td></tr>
+        <tr><td>Data selling</td><td>Never</td></tr>
+        <tr><td>Forgotten password recovery</td><td>Only if "Reset by Owner" is enabled</td></tr>
+        <tr><td>Data deletion</td><td>Uninstall to remove everything</td></tr>
+    </table>
+
+    <div class="contact">
+        <h3>Contact Us</h3>
+        <p>Questions about this policy? Email us at <a href="mailto:privacy@cheenu.net">privacy@cheenu.net</a></p>
+    </div>
+</div>
+</body>
+</html>
